@@ -1,1 +1,16 @@
-![Use Case Diagram]()
+# Organization of the Code
+
+The code is organized in a simple way. There is a separate class for each view in the GUI; these classes are affixed with the suffix _Controller_. Each one contains methods that initialize the view to display the desired information based on the given. These view classes work together with their respective FXML layouts that describe the layout of the view. 
+
+The views work together with data classes that assist with the management of the movie and user classes as these have lots of attributes to deal with. 
+
+Lastly, the classes interface with the database through the DatabaseConnector Class. This is where the SQL statements that query the database reside. Due to this connection, the SQL queries are abstracted away behind methods. This eases the changing of a query without having to rewrite the method connections in every single class that utilizes it.
+
+![Class Diagram](https://i.imgur.com/ocEBupk.png)
+
+
+# Processes
+
+![Sequence Diagram](https://i.imgur.com/zTiebng.png)
+
+![State Chart: Adding a Movie](https://i.imgur.com/UbvoO0n.png)
