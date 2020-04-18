@@ -6,10 +6,14 @@ The views work together with data classes that assist with the management of the
 
 Lastly, the classes interface with the database through the DatabaseConnector Class. This is where the SQL statements that query the database reside. Due to this connection, the SQL queries are abstracted away behind methods. This eases the changing of a query without having to rewrite the method connections in every single class that utilizes it.
 
+Here one can see the Class Diagram that shows the layout of the classes.
+
 ![Class Diagram](https://i.imgur.com/ocEBupk.png)
 
 
 # Processes
+
+In this section, one can see the communication between objects and in between an object. 
 
 ![Sequence Diagram](https://i.imgur.com/zTiebng.png)
 
