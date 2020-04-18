@@ -17,4 +17,6 @@ In this section, one can see the communication between objects and in between an
 
 ![Sequence Diagram](https://i.imgur.com/zTiebng.png)
 
+Perhaps the most important state chart is shown below, the process of adding / requesting to add a movie.
+
 ![State Chart: Adding a Movie](https://i.imgur.com/UbvoO0n.png)
