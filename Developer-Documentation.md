@@ -10,12 +10,16 @@ Here one can see the Class Diagram that shows the layout of the classes.
 
 ![Class Diagram](https://i.imgur.com/ocEBupk.png)
 
+Here one can see the ER Diagram for the database.
+
+![Class Diagram](https://imgur.com/nRccXfE)
+
 
 # Processes
 
 In this section, one can see the communication between objects and in between an object. 
 
-![Sequence Diagram](https://i.imgur.com/zTiebng.png)
+![Sequence Diagram](https://imgur.com/EgLLxNY)
 
 Perhaps the most important state chart is shown below, the process of adding / requesting to add a movie.
 
