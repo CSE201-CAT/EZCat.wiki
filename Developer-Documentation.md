@@ -8,11 +8,11 @@ Lastly, the classes interface with the database through the DatabaseConnector Cl
 
 Here one can see the Class Diagram that shows the layout of the classes.
 
-![Class Diagram](https://i.imgur.com/ocEBupk.png)
+![Class Diagram](https://i.imgur.com/EgLLxNY.png)
 
 Here one can see the ER Diagram for the database.
 
-![Class Diagram](https://imgur.com/nRccXfE)
+![Class Diagram](https://i.imgur.com/nRccXfE.png)
 
 
 # Processes
