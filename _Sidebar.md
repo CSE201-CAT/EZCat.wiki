@@ -1,7 +1,7 @@
 # Table of Contents
-* Home
+* [Home](https://github.com/CSE201-CAT/EZCat/wiki)
 * [User Documentation](https://github.com/CSE201-CAT/EZCat/wiki/User-Documentation)
-* Developer Documentation[Developer Documentation](https://github.com/CSE201-CAT/EZCat/wiki/Developer-Documentation)
+* [Developer Documentation](https://github.com/CSE201-CAT/EZCat/wiki/Developer-Documentation)
      * Releases
      * Overall Description
      * Features
