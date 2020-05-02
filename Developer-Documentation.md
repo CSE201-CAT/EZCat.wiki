@@ -11,6 +11,10 @@ The master branch contains the latest release code.
 Thus far, there is only one major release. This is the Version 1.0 that was released in May 2020.
 Tracking the next release can be done on the [Trello Board](https://trello.com/b/sXewy8Rt).
 
+# Development Setup Help
+
+Much of the development setup (such as getting JavaFX, JUnit, and MySQL) is taken care of by the Maven build script, but sometimes JavaFX still will not be recognized initially.
+If you still need help setting up JavaFX please consult this guide: https://docs.google.com/presentation/d/1jpbJqcVdQSH7kz_RfrxE0QjOk7qXu_1mF3RC_xRVsw8/edit?usp=sharing
 
 # Overall Description
 
