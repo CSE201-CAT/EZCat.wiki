@@ -2,8 +2,7 @@
 1. Releases
 2. Overall Description
 3. Features
-4. External Interface Requirements
-5. Other Nonfunctional Requirements
+4. Other Nonfunctional Requirements
 
 
 # Releases
