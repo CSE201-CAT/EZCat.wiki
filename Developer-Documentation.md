@@ -1,3 +1,10 @@
+# Table of Contents
+1. Releases
+2. Overall Description
+3. Features
+4. External Interface Requirements
+5. Other Nonfunctional Requirements
+
 # Organization of the Code
 
 The code is organized in a simple way. There is a separate class for each view in the GUI; these classes are affixed with the suffix _Controller_. Each one contains methods that initialize the view to display the desired information based on the given. These view classes work together with their respective FXML layouts that describe the layout of the view. 
