@@ -70,11 +70,17 @@ This section describes the features of the EZCat Application. If the flow betwee
      * Priority - high
      * Source - customer
      * Actors - An end user requests, an assigned admin accepts or vetos
+     * Nonfunctional Requirements
+          * Removing a movie must ensure that they are removed in the ratings and comments page as well.
 1. Log in / Create an Account
      * To ensure the quality of the Application all users must log in to be able to use the catalogue. 
      * Priority - high
      * Source - customer
      * Actors - An end user or an assigned admin
+     * Nonfunctional Requirements
+          * The following should be unlikely to be noticed by an average user, but is important to note.
+          * A username shall be less than 100 characters or it will be truncated.
+          * A password shall be less than 100 characters or it will be truncated.
 1. Request a movie to be added
      * If a user desires a new movie to be added, the user should have a way to request this.
      * Priority - high
@@ -85,6 +91,8 @@ This section describes the features of the EZCat Application. If the flow betwee
      * Priority - high
      * Source - customer
      * Actors - An end user requests, an assigned admin accepts or vetos
+     * Nonfunctional Requirements
+          * Editing a movie must ensure that they are updated in the ratings and comments page as well.
 1. View movies in a certain genre
      * Users should be able to look for movies that fall in a certain genre.
      * Priority - high
@@ -114,3 +122,4 @@ This section describes the features of the EZCat Application. If the flow betwee
 
 # Other Nonfunctional Requirements
 
+Any and all nonfunctional requirements are specified in the features that contain them.
