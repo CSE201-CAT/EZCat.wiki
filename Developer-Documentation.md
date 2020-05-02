@@ -1,8 +1,8 @@
 # Table of Contents
-1. Releases
-2. Overall Description
-3. Features
-4. Other Nonfunctional Requirements
+* [Releases](https://github.com/CSE201-CAT/EZCat/wiki/Developer-Documentation#releases)
+* [Overall Description](https://github.com/CSE201-CAT/EZCat/wiki/Developer-Documentation#overall-description)
+* [Features](https://github.com/CSE201-CAT/EZCat/wiki/Developer-Documentation#features)
+* [Other Nonfunctional Requirements](https://github.com/CSE201-CAT/EZCat/wiki/Developer-Documentation#other-nonfunctional-requirements)
 
 
 # Releases
