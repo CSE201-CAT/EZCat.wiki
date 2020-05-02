@@ -9,6 +9,7 @@
 
 The master branch contains the latest release code.
 Thus far, there is only one major release. This is the Version 1.0 that was released in May 2020.
+Tracking the next release can be done on the [Trello Board](https://trello.com/b/sXewy8Rt).
 
 
 # Overall Description
@@ -34,7 +35,7 @@ Here one can see the ER Diagram for the database. The database is designed to be
 ![ER Diagram](https://i.imgur.com/nRccXfE.png)
 
 
-# Processes
+## Processes
 
 In this section, one can see the communication between objects and in between an object. 
 
@@ -43,3 +44,73 @@ In this section, one can see the communication between objects and in between an
 Perhaps the most important state chart is shown below, the process of adding / requesting to add a movie.
 
 ![State Chart: Adding a Movie](https://i.imgur.com/UbvoO0n.png)
+
+
+# Features
+
+This section describes the features of the EZCat Application. If the flow between features or within one is desired to be visualized, please consult the diagrams in the Overall Description Section.
+
+1. View Profiles of users (including self)
+     * Users should be able to see their own profile as well as others so they can see what other people comment about movies.
+     * Priority - low
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. See and Search for other users to be able to see their comments
+     * To make the viewing of profiles easier, users should be able to search for other users
+     * Priority - low
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. Search for studios to see new movies and ratings for said movies
+     * Users should be able to look for movies made by a studio.
+     * Priority - high
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. Request a movie to be taken down for various reasons
+     * If a user feels that there is a need for a movie to be removed, the user should have a way to request this.
+     * Priority - high
+     * Source - customer
+     * Actors - An end user requests, an assigned admin accepts or vetos
+1. Log in / Create an Account
+     * To ensure the quality of the Application all users must log in to be able to use the catalogue. 
+     * Priority - high
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. Request a movie to be added
+     * If a user desires a new movie to be added, the user should have a way to request this.
+     * Priority - high
+     * Source - customer
+     * Actors - An end user requests, an assigned admin accepts or vetos
+1. Request a movie to be edited
+     * If a user feels that there is a need for a movie to be edited, the user should have a way to request this.
+     * Priority - high
+     * Source - customer
+     * Actors - An end user requests, an assigned admin accepts or vetos
+1. View movies in a certain genre
+     * Users should be able to look for movies that fall in a certain genre.
+     * Priority - high
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. Bookmark movies / Add to a watchlist
+     * To make it easier to look for one's favorite movies, users should have a way to save certain movies. 
+     * Priority - medium
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. View all movies created by a certain director
+     * Users should be able to look for movies made by a certain director.
+     * Priority - high
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. Rate movies
+     * Users should be able to rate a movie in order to help others determine if the movie is worth viewing.
+     * Priority - medium
+     * Source - customer
+     * Actors - An end user or an assigned admin
+1. Comment on movies
+     * Users should be able to comment on a movie in order to help others determine if the movie is worth viewing, as well as to socialize.
+     * Priority - medium
+     * Source - customer
+     * Actors - An end user or an assigned admin
+
+
+# Other Nonfunctional Requirements
+
