@@ -5,7 +5,20 @@
 4. External Interface Requirements
 5. Other Nonfunctional Requirements
 
-# Organization of the Code
+
+# Releases
+
+The master branch contains the latest release code.
+Thus far, there is only one major release. This is the Version 1.0 that was released in May 2020.
+
+
+# Overall Description
+
+The EZCat Application aims to make a movie catalogue that is easy to use and contains all of the important features users may desire.
+
+Currently, the application has only been developed for a desktop app. This desktop app should be usable on any operating system that can run Java. Important to note is that the backend utilizes a cloud based database to store the movies and user information. This means that a browser or mobile based application is quite feasible.
+
+## Organization of the Code
 
 The code is organized in a simple way. There is a separate class for each view in the GUI; these classes are affixed with the suffix _Controller_. Each one contains methods that initialize the view to display the desired information based on the given. These view classes work together with their respective FXML layouts that describe the layout of the view. 
 
@@ -17,7 +30,7 @@ Here one can see the Class Diagram that shows the layout of the classes.
 
 ![Class Diagram](https://i.imgur.com/ocEBupk.png)
 
-Here one can see the ER Diagram for the database.
+Here one can see the ER Diagram for the database. The database is designed to be normalized, ensuring that data integrity is sustained as the movie database and userbase grows.
 
 ![ER Diagram](https://i.imgur.com/nRccXfE.png)
 
