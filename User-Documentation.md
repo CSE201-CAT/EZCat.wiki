@@ -1,7 +1,7 @@
-#Descriptive Document
+# Descriptive Document
 EZCat is a semi-social movie catalog that users upload information about their favorite movies today. Having a way to search for different movies, via different keys. Such as searching for a specific title, or director, or any other of our attributes. The user also has the ability to follow certain users, and be notified whenever they post a comment on a movie, and to follow certain studios to know whenever they publish a movie to the application. Any user is able to view the profiles of their fellow users, which includes the stored information on our users. These are things like comments, movies bookmarked, and ratings given to various movies. This essentially sums up the main features of EZCat.
 
-#User Manual:
+# User Manual
     EZCat is a very simple application. Anything you want to do, all you need is to type in the search bar, or press the labeled button. Still we have a list on how to do certain functions.
     Creating an account: Upon opening the application, enter your new username and password, and then click “Make Account and Login”
     Adding a movie to the catalog: Click on the “New…” button at the bottom of the main page, enter the information, and then click submit and voila, it’s been submitted to our administrators.
