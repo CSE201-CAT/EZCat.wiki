@@ -7,7 +7,7 @@ EZCat is a semi-social movie catalog that users upload information about their f
     Adding a movie to the catalog: Click on the “New…” button at the bottom of the main page, enter the information, and then click submit and voila, it’s been submitted to our administrators.
     Editing a movie that’s already in the catalog: Select the movie you want to edit from the movie list, click on the “Edit” button, enter the information, and then click submit and voila, it’s been submitted to our administrators.
     Request to delete a movie: Select the movie you want to delete from the movie list, click on the “Delete” button and voila, it’s been submitted to our administrators.
-Bookmark a movie: Select the movie you want to bookmark from the movie list, click on the “Bookmark” button and voila, it’s been submitted to our administrators.
+    Bookmark a movie: Select the movie you want to bookmark from the movie list, click on the “Bookmark” button and voila, it’s been submitted to our administrators.
     Searching for a movie: Enter your query into the big search bar that says, “search genre or director” inside of it. Then click search.
     View comment of a specific movie: Select the desired movie, and then click “Comments Page”.
     View others profiles: Click on the “View Profile” tab, enter username in the “search people” search bar in the new window that opens up. Then press search.
